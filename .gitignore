@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Local tool settings — machine-specific, not part of the site
+.claude/settings.local.json

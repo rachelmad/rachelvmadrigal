@@ -1,0 +1,76 @@
+# rachelvmadrigal.com
+
+A static personal site. No build step, no dependencies, no framework, no
+JavaScript — just two HTML pages and a stylesheet.
+
+## Files
+
+```
+index.html                  the homepage
+hire.html                   resume-style page for hiring managers
+assets/css/styles.css       all styling, shared by both pages
+assets/fonts/               self-hosted webfonts (no Google Fonts request)
+assets/img/                 hero photo, site icons
+```
+
+## The two pages
+
+| Page | URL          | Purpose                          |
+| ---- | ------------ | -------------------------------- |
+| Home | `/`          | the personal homepage            |
+| Hire | `/hire.html` | resume-style page for recruiters |
+
+They're ordinary pages linked with ordinary `<a href>` tags. The homepage's nav
+links (`#ship`, `#now`, `#about`) jump to sections within it; from `hire.html`
+those same links point back at `/#ship` and friends.
+
+The two pages each carry their own copy of the `<nav>` block and `<head>`. If
+you change one, change the other — that duplication is the price of having no
+build step, and with two pages it's a fair trade.
+
+`index.html` has one small `<script>` in its head: the hire page used to live
+at `/#hire`, so anyone still holding that old link gets redirected to
+`/hire.html`. It's safe to delete once those links have aged out.
+
+## Icons
+
+`assets/img/icon.svg` is the real site icon — a pink circle, so it stays sharp
+at any size. Two fallbacks sit beside it because not every platform takes an
+SVG icon:
+
+| File                  | Used by                                        |
+| --------------------- | ---------------------------------------------- |
+| `icon.svg`            | browser tabs, everywhere modern                |
+| `favicon-32.png`      | older browsers that ignore SVG favicons        |
+| `apple-touch-icon.png`| iOS "Add to Home Screen" (never uses SVG)      |
+
+If you change the mark, change all three. The pink is `#ff4fa3`, the same
+`--pink` used throughout `styles.css`.
+
+## Editing
+
+- **Colors** — every color is a CSS custom property in `:root` at the top of
+  `styles.css`. Change it once there. Dark mode redefines the same names in
+  `@media (prefers-color-scheme: dark)`, so both themes stay in sync.
+- **Copy** — plain text in the HTML, grouped under commented section headers
+  (`Hero`, `Selected work`, `Now`, `About`, `Contact`).
+- **Adding a card** — copy an existing `<article class="card">` block in
+  `index.html`. The colored header uses `top-a` / `top-b` / `top-c` for the
+  three color variants.
+- **Adding a third page** — copy `hire.html`, keep the `<head>` and `<nav>`
+  blocks, replace the content between them and `</body>`.
+
+## Running it locally
+
+The pages use absolute asset paths (`/assets/...`), so serve the folder rather
+than opening the files directly:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Deploying
+
+Upload the whole folder. Both `.html` files sit at the root, so `hire.html`
+becomes `yoursite.com/hire.html`.

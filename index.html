@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Rachel V. Madrigal</title>
+  <meta name="description" content="Product-minded software engineer in Houston, TX. Ten years of shipping software at startups and enterprises. Everything is buildable.">
+
+  <!-- Link preview cards (Slack, iMessage, LinkedIn, ...) -->
+  <meta property="og:title" content="Rachel V. Madrigal">
+  <meta property="og:description" content="Product-minded software engineer in Houston, TX. Everything is buildable.">
+  <meta property="og:type" content="website">
+
+  <!-- Browser chrome color on mobile; matches --cream in styles.css -->
+  <meta name="theme-color" content="#f9efdf">
+
+  <!-- Icons. The SVG is the real one; the PNG is a fallback for browsers that
+       don't take SVG favicons, and iOS only ever uses apple-touch-icon. -->
+  <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- The hire page used to live at /#hire. Anyone still holding that link
+       (a job application, a DM) gets sent to the real page. Safe to delete
+       once those links have aged out. -->
+  <script>
+    if (location.hash === '#hire') { location.replace('/hire.html'); }
+  </script>
+</head>
+<body>
+<nav>
+  <div class="navin">
+    <a class="logo" href="/">Rachel V<span class="dot">.</span> Madrigal</a>
+    <a class="nl" href="#ship">Highlights</a>
+    <a class="nl" href="#now">Now</a>
+    <a class="nl" href="#about">About</a>
+    <a class="pill" href="/hire.html">Hiring? <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</nav>
+
+
+<!-- Hero -->
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="badge">&#10022; Product-minded engineer &middot; Houston, TX</span>
+
+      <h1>
+        <span class="script">Everything</span>
+        <span class="rest">is buildable<span class="pdot">.</span></span>
+      </h1>
+
+      <p class="lede">Hi! I'm Rachel: engineer, systems person, chronic builder. Everything I build starts with the same three questions: Who is it for? What's their problem? How can I help? Ten years of shipping software says the method works.</p>
+
+      <div class="ctas">
+        <a class="pill" href="/hire.html">See my work <span aria-hidden="true">&rarr;</span></a>
+
+        <!-- The squiggle under "About me" is a hand-drawn SVG underline -->
+        <a class="underlink" href="#about">About me
+          <svg viewBox="0 0 120 10" aria-hidden="true">
+            <path d="M3 7 Q 30 1 60 6 T 117 4" fill="none" stroke="var(--coral)" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="heroart">
+      <div class="photowrap">
+        <img class="mephoto" src="/assets/img/rachel.webp" alt="Rachel Madrigal smiling in front of a pink circle" width="800" height="800">
+      </div>
+
+      <!-- Rotating stamp. The text rides the invisible #circ path. -->
+      <svg class="stamp" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <path id="circ" d="M50,50 m-35,0 a35,35 0 1,1 70,0 a35,35 0 1,1 -70,0"/>
+        </defs>
+        <circle cx="50" cy="50" r="49" fill="var(--yellow)"/>
+        <text font-size="8.4" fill="var(--berry)">
+          <textPath href="#circ" textLength="218" lengthAdjust="spacing">EVERYTHING IS BUILDABLE &#183; HOUSTON &#183;</textPath>
+        </text>
+        <circle cx="50" cy="50" r="6.5" fill="var(--berry)"/>
+      </svg>
+    </div>
+  </header>
+</div>
+
+
+<!-- Selected work ------------------------------------------------------- -->
+<div class="wave" aria-hidden="true">
+  <svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+    <path d="M0,26 C240,52 480,0 720,18 C960,36 1200,8 1440,26 L1440,52 L0,52 Z" fill="var(--berry)"/>
+  </svg>
+</div>
+
+<section class="band band-pink" id="ship">
+  <div class="wrap">
+    <span class="eyebrow">Selected work</span>
+    <h2 class="bandtitle">Things I've shipped</h2>
+
+    <div class="cards">
+      <article class="card">
+        <div class="top top-a" aria-hidden="true">$100K+</div>
+        <div class="body">
+          <span class="tag">Twingate &middot; security startup</span>
+          <h3>Billing overhaul that unlocked $100K+ ARR</h3>
+          <p>Led the product-wide billing and pricing rebuild with the C-suite, sales, and 20+ engineers.</p>
+          <a class="gobtn" href="/hire.html" aria-label="Read more on the hiring page">&rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="top top-b" aria-hidden="true">0 to 1</div>
+        <div class="body">
+          <span class="tag">Tackle.io &middot; cloud marketplaces</span>
+          <h3>A public API taken from idea to adoption</h3>
+          <p>Owned Tackle's public API and webhooks from inception to market adoption, leading 5 engineers on versioning, architecture, and documentation.</p>
+          <a class="gobtn" href="/hire.html" aria-label="Read more on the hiring page">&rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="top top-c" aria-hidden="true">Hours&nbsp;to&nbsp;10&nbsp;min</div>
+        <div class="body">
+          <span class="tag">Camden &middot; enterprise</span>
+          <h3>The HR integration every new hire runs through</h3>
+          <p>Designed and built the Taleo-to-Oracle integration, cutting manual work from hours to 10 minutes.</p>
+          <a class="gobtn" href="/hire.html" aria-label="Read more on the hiring page">&rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Same wave flipped upside down to close the band -->
+<div class="wave wave-flip" aria-hidden="true">
+  <svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+    <path d="M0,26 C240,52 480,0 720,18 C960,36 1200,8 1440,26 L1440,52 L0,52 Z" fill="var(--berry)"/>
+  </svg>
+</div>
+
+
+<!-- Now ----------------------------------------------------------------- -->
+<section class="now" id="now">
+  <div class="wrap">
+    <span class="eyebrow">Right now</span>
+    <h2 class="bandtitle">What I'm building in public</h2>
+
+    <div class="cols3">
+      <div>
+        <div class="iconcirc ic-a" aria-hidden="true">&#9679;</div>
+        <h3>A Pilates business that runs on Obsidian</h3>
+        <p>I teach classical Pilates (Peak certified) and run the whole business in Obsidian with Claude: client tracking, automated reporting, weekly metrics, a content pipeline. It's the same systems framework I used to ship cloud products. I'm not even joking.</p>
+      </div>
+
+      <div>
+        <div class="iconcirc ic-b" aria-hidden="true">&#9654;</div>
+        <h3>A YouTube channel about systems</h3>
+        <p>Obsidian, personal knowledge management, and what happens when you treat your notes like a codebase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- About --------------------------------------------------------------- -->
+<div class="wave" aria-hidden="true">
+  <svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+    <path d="M0,26 C240,0 480,52 720,34 C960,16 1200,44 1440,26 L1440,52 L0,52 Z" fill="var(--peach)"/>
+  </svg>
+</div>
+
+<section class="band band-peach" id="about">
+  <div class="wrap aboutgrid">
+    <div>
+      <span class="eyebrow eyebrow-left">A little about me</span>
+      <h2 class="bandtitle left tight">Pick one thing? <span class="script script-pink">No thanks.</span></h2>
+      <p>I've been an engineer, a product manager, and now a business owner. The industries kept changing (oil and gas, real estate, cloud marketplaces, network security), but the job was always the same: understand the problem, build the system, ship it.</p>
+      <p class="soft">Off the clock I compete in West Coast Swing, lift heavy things on purpose, and keep an Obsidian vault that is honestly better organized than most codebases I've met.</p>
+    </div>
+
+    <div>
+      <p class="quote">Being a generalist is <span class="script">a skill.</span> You just have to learn how to use it.</p>
+      <div class="chips">
+        <span class="chip"><span class="h">&bull;</span> west coast swing <span class="h">&bull;</span></span>
+        <span class="chip"><span class="h">&bull;</span> powerlifting <span class="h">&bull;</span></span>
+        <span class="chip"><span class="h">&bull;</span> obsidian nerd <span class="h">&bull;</span></span>
+        <span class="chip"><span class="h">&bull;</span> pilates instructor <span class="h">&bull;</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wave wave-flip" aria-hidden="true">
+  <svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+    <path d="M0,26 C240,0 480,52 720,34 C960,16 1200,44 1440,26 L1440,52 L0,52 Z" fill="var(--peach)"/>
+  </svg>
+</div>
+
+
+<!-- Contact ------------------------------------------------------------- -->
+<section class="contact">
+  <div class="wrap">
+    <span class="script" aria-hidden="true">say hi!</span>
+    <h2>Let's build something together</h2>
+    <p>Hiring? Start with <a href="/hire.html">the good stuff</a>. For everyone else, my inbox is friendly.</p>
+    <a class="pill" href="mailto:hey@rachelvmadrigal.com">hey@rachelvmadrigal.com <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer></footer>
+</div>
+
+</body>
+</html>
