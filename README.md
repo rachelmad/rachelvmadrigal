@@ -9,7 +9,7 @@ JavaScript — just two HTML pages and a stylesheet.
 index.html                  the homepage
 hire.html                   resume-style page for hiring managers
 assets/css/styles.css       all styling, shared by both pages
-assets/fonts/               self-hosted webfonts (no Google Fonts request)
+assets/fonts/               self-hosted webfonts, plus their licenses
 assets/img/                 hero photo, site icons
 ```
 
@@ -59,6 +59,22 @@ If you change the mark, change all three. The pink is `#ff4fa3`, the same
   three color variants.
 - **Adding a third page** — copy `hire.html`, keep the `<head>` and `<nav>`
   blocks, replace the content between them and `</body>`.
+
+## Fonts
+
+All three are self-hosted in `assets/fonts/` rather than loaded from Google
+Fonts, so the site makes no third-party requests and nothing breaks if an
+external service goes down.
+
+| Font            | Used for            | License |
+| --------------- | ------------------- | ------- |
+| Fraunces        | headings            | [OFL 1.1](assets/fonts/OFL-Fraunces.txt) — © The Fraunces Project Authors |
+| Instrument Sans | body copy           | [OFL 1.1](assets/fonts/OFL-InstrumentSans.txt) — © The Instrument Sans Project Authors |
+| La Belle Aurore | the handwritten accent | [OFL 1.1](assets/fonts/OFL-LaBelleAurore.txt) — © Kimberly Geswein |
+
+The SIL Open Font License allows redistributing these files with the site; the
+license text has to travel with them, which is what those `.txt` files are for.
+Keep them next to the fonts.
 
 ## Running it locally
 
