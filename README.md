@@ -1,7 +1,6 @@
 # rachelvmadrigal.com
 
-A static personal site. No build step, no dependencies, no framework, no
-JavaScript — just two HTML pages and a stylesheet.
+My personal site. See what I've done, what I'm up to, and what I'm looking for. 
 
 ## Files
 
