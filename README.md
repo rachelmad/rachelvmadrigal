@@ -7,25 +7,32 @@ My personal site. See what I've done, what I'm up to, and what I'm looking for.
 ```
 index.html                  the homepage
 hire.html                   resume-style page for hiring managers
-assets/css/styles.css       all styling, shared by both pages
+projects/this-site.html     case study: how this site is built
+assets/css/styles.css       all styling, shared by every page
 assets/fonts/               self-hosted webfonts, plus their licenses
 assets/img/                 hero photo, site icons
 ```
 
-## The two pages
+## The pages
 
-| Page | URL          | Purpose                          |
-| ---- | ------------ | -------------------------------- |
-| Home | `/`          | the personal homepage            |
-| Hire | `/hire.html` | resume-style page for recruiters |
+| Page      | URL                        | Purpose                              |
+| --------- | -------------------------- | ------------------------------------ |
+| Home      | `/`                        | the personal homepage                |
+| Hire      | `/hire.html`               | resume-style page for recruiters     |
+| This site | `/projects/this-site.html` | case study of how this site is built |
 
 They're ordinary pages linked with ordinary `<a href>` tags. The homepage's nav
-links (`#ship`, `#now`, `#about`) jump to sections within it; from `hire.html`
-those same links point back at `/#ship` and friends.
+links (`#ship`, `#now`, `#about`) jump to sections within it; from the other
+pages those same links point back at `/#ship` and friends.
 
-The two pages each carry their own copy of the `<nav>` block and `<head>`. If
-you change one, change the other — that duplication is the price of having no
-build step, and with two pages it's a fair trade.
+Each page carries its own copy of the `<nav>` block and `<head>`. If you
+change one, change the others — that duplication is the price of having no
+build step, and with three pages it's a fair trade.
+
+Future project case studies go in `projects/` alongside `this-site.html`.
+There's deliberately no `/projects.html` index page or "Projects" nav link
+yet: one project makes a thin portfolio. Add both once there are two or
+three pages in the folder.
 
 `index.html` has one small `<script>` in its head: the hire page used to live
 at `/#hire`, so anyone still holding that old link gets redirected to

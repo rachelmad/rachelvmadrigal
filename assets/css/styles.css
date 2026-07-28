@@ -527,7 +527,6 @@ h2.left { text-align: left; }
   grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
   gap: 34px;
   margin-top: 8px;
-  max-width: 760px;
   margin-inline: auto;
 }
 
@@ -562,6 +561,15 @@ h2.left { text-align: left; }
 }
 
 :root[data-theme="dark"] .ic-b { color: #ffd3e6; }
+
+.ic-c {
+  background: var(--coral);
+  border-color: transparent;
+  color: #fff8f0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-family: ui-monospace,'SF Mono',Menlo,monospace;
+}
 
 .cols3 h3 {
   text-align: center;
@@ -670,7 +678,8 @@ footer {
 }
 
 /* ======================================================================
-   hire.html — resume-style page for hiring managers
+   hire.html and projects/*.html — the resume-style page for hiring
+   managers, and the project case-study pages that share its layout
    ====================================================================== */
 
 .hire-hero { padding: 64px 0 30px; max-width: 760px; }
@@ -730,6 +739,16 @@ footer {
 .proof li { margin: 7px 0; max-width: 72ch; }
 
 .proof li::marker { color: var(--coral); }
+
+.proof code {
+  font-family: ui-monospace,'SF Mono',Menlo,monospace;
+  font-size: .85em;
+  background: var(--peach);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
 
 .stack {
   font-size: .94rem;
@@ -813,3 +832,7 @@ footer {
 
 /* Handwritten accent in the hot pink instead of inheriting the text color */
 .script-pink { color: var(--pink); }
+
+/* The keywords line on the case-study page runs the full card width,
+   unlike the reading-width .stack line on hire.html */
+.stack-wide { max-width: none; }

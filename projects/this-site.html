@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Built to be rebuilt &middot; Rachel V. Madrigal</title>
+  <meta name="description" content="A personal site is never finished. It changes every time its owner does. The decisions behind this version of rachelvmadrigal.com, and what they say about how I work.">
+
+  <!-- Link preview cards (Slack, iMessage, LinkedIn, ...) -->
+  <meta property="og:title" content="Built to be rebuilt">
+  <meta property="og:description" content="This version is the engineering era. The decisions behind the rebuild of rachelvmadrigal.com, and what they say about how I work.">
+  <meta property="og:type" content="article">
+
+  <!-- Browser chrome color on mobile; matches --cream in styles.css -->
+  <meta name="theme-color" content="#f9efdf">
+
+  <!-- Icons. The SVG is the real one; the PNG is a fallback for browsers that
+       don't take SVG favicons, and iOS only ever uses apple-touch-icon. -->
+  <link rel="icon" type="image/svg+xml" href="/assets/img/icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<nav>
+  <div class="navin">
+    <a class="logo" href="/">Rachel V<span class="dot">.</span> Madrigal</a>
+    <a class="nl" href="/#ship">Highlights</a>
+    <a class="nl" href="/#now">Now</a>
+    <a class="nl" href="/#about">About</a>
+    <a class="pill" href="/hire.html">Hiring? <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</nav>
+
+
+<div class="wrap">
+  <header class="hire-hero">
+    <span class="badge">Case study &middot; this website</span>
+    <h1>Built to be <span class="script">rebuilt.</span></h1>
+    <p class="lede">A personal site is never finished. It changes every time its owner does. This version is the engineering era, and this page is the tour: what I decided while building it, and what those decisions say about how I work.</p>
+  </header>
+
+  <p class="stack stack-wide"><b>Keywords you might be searching for:</b> HTML &middot; CSS &middot; Git &middot; GitHub &middot; Netlify &middot; CI/CD &middot; AI-assisted development &middot; Claude</p>
+
+  <div class="prooflist">
+    <div class="proof">
+      <h3>KISS</h3>
+      <p class="role">My favorite engineering rule</p>
+      <ul>
+        <li>Right now, this website only has 3 pages, so I've opted to build it with basic HTML and CSS.</li>
+        <li>The trade-off is some copy-paste: each page repeats the same header and nav. If and when it grows, I can reconsider using a JavaScript framework to keep it manageable.</li>
+      </ul>
+    </div>
+
+    <div class="proof">
+      <h3>Design tokens and dark mode for free</h3>
+      <p class="role">One palette, two themes</p>
+      <ul>
+        <li>Every color on the site is a CSS custom property at the top of the stylesheet.</li>
+        <li>Dark mode just redefines the same names under <code>prefers-color-scheme: dark</code>, with a <code>data-theme</code> attribute override that wins if it's ever set.</li>
+        <li>It also means I can swap the whole palette whenever I want, and knowing me, that'll probably be next week.</li>
+      </ul>
+    </div>
+
+    <div class="proof">
+      <h3>Built with the help of Claude</h3>
+      <p class="role">My pair programmer</p>
+      <ul>
+        <li>I built this site with Claude: I set the direction, make the decisions, and nothing ships until I've read it.</li>
+        <li>I like to think of AI as a very eager junior employee: great for executing fast, but still requiring constant supervision.</li>
+      </ul>
+    </div>
+
+    <div class="proof">
+      <h3>Netlify CI/CD</h3>
+      <p class="role">GitHub &rarr; Netlify, on every push</p>
+      <ul>
+        <li>The source lives in a <a href="https://github.com/rachelmad/rachelvmadrigal" target="_blank" rel="noopener">public GitHub repo</a>. Pushing to <code>main</code> triggers a Netlify deploy automatically.</li>
+        <li>Fun fact: At Camden, we used to literally copy and paste files from our local to the production server. Once I learned how to enable Azure Pipelines there, I never looked back.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cta">
+    <span class="frh">Don't take my word for it.</span>
+    <p>The repo is public: commit history, README, and every trade-off documented where the next reader will find it.</p>
+    <a class="pill" href="https://github.com/rachelmad/rachelvmadrigal" target="_blank" rel="noopener">Read the source on GitHub <span aria-hidden="true">&rarr;</span></a>
+    <p class="links">
+      <a href="/">Home</a> &middot;
+      <a href="/hire.html">Hiring? Start here</a>
+    </p>
+  </div>
+</div>
+
+<div class="hire-foot">
+  <span><a href="/">&larr; Back to the whole person</a></span>
+</div>
+
+</body>
+</html>
