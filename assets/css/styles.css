@@ -750,6 +750,13 @@ footer {
   white-space: nowrap;
 }
 
+/* Current projects: a proof card ahead of the work history, tinted like the
+   CTA box so it reads as "now" rather than another resume entry */
+.current {
+  background: var(--peach);
+  margin: 40px 0;
+}
+
 .stack {
   font-size: .94rem;
   color: var(--muted);
