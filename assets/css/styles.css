@@ -548,21 +548,27 @@ h2.left { text-align: left; }
   background: transparent;
 }
 
-.ic-a {
+.icon-a {
   background: var(--yellow);
   border-color: transparent;
   color: #57230f;
+  font-size: 1.8rem;   /* the ◆ glyph renders small for its em box */
+  padding-bottom: 4px; /* the font draws ◆ low in its em box; recenter the ink */
 }
 
-.ic-b {
+.icon-b {
   background: var(--pinkband);
   border-color: transparent;
   color: var(--berry);
 }
 
-:root[data-theme="dark"] .ic-b { color: #ffd3e6; }
+@media (prefers-color-scheme: dark) {
+  .icon-b { background: #7c3a56; color: #ffdcea; }
+}
 
-.ic-c {
+:root[data-theme="dark"] .icon-b { background: #7c3a56; color: #ffdcea; }
+
+.icon-c {
   background: var(--coral);
   border-color: transparent;
   color: #fff8f0;
@@ -698,7 +704,6 @@ footer {
   font-size: 1.28em;
   font-weight: 400;
 }
-
 .hire-hero .lede {
   font-size: 1.1rem;
   color: var(--muted);
@@ -740,6 +745,24 @@ footer {
 
 .proof li::marker { color: var(--coral); }
 
+.keywords {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--coral);
+  font-weight: 400;
+}
+
+/* On the case-study page the keywords sit inside the hero header under the
+   lede, so they drop the hairline separator the in-card lines use */
+.hire-hero .keywords {
+  border-top: 0;
+  padding-top: 0;
+}
+
 .proof code {
   font-family: ui-monospace,'SF Mono',Menlo,monospace;
   font-size: .85em;
@@ -757,26 +780,26 @@ footer {
   margin: 40px 0;
 }
 
-.stack {
-  font-size: .94rem;
-  color: var(--muted);
-  max-width: 72ch;
+.repolink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 0 8px;
+  vertical-align: -4px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: .92rem;
+  text-decoration: none;
 }
 
-.stack b { color: var(--ink); }
-
-.quiet {
-  font-size: .94rem;
-  color: var(--muted);
-  max-width: 62ch;
-}
+.repolink:hover { color: var(--coral); }
 
 .cta {
   background: var(--peach);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 34px 36px;
-  margin: 40px 0 0;
+  margin: 40px 0 56px;
   text-align: center;
 }
 
@@ -791,17 +814,29 @@ footer {
 
 .cta .links { margin-top: 16px; font-size: .92rem; }
 
-.hire-foot {
-  max-width: 1020px;
-  margin: 0 auto;
-  padding: 30px 24px 56px;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  color: var(--muted);
-  font-size: .85rem;
+.social-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
 }
+
+.social-links a {
+  display: inline-flex;
+  color: var(--ink);
+}
+
+.social-links a:hover { color: var(--coral); }
+
+.social-links svg { width: 22px; height: 22px; }
+
+/* Inside the hire-page CTA the icons sit on their own row, centered
+   below the email pill, rather than inline like in the homepage hero */
+.cta .social-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
 
 /* ======================================================================
    Entrance animations — skipped entirely for visitors who ask their OS
@@ -840,6 +875,3 @@ footer {
 /* Handwritten accent in the hot pink instead of inheriting the text color */
 .script-pink { color: var(--pink); }
 
-/* The keywords line on the case-study page runs the full card width,
-   unlike the reading-width .stack line on hire.html */
-.stack-wide { max-width: none; }
