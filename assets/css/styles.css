@@ -300,6 +300,13 @@ nav .pill { padding: 9px 20px; }
   margin-bottom: 26px;
 }
 
+.cta-secondary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
 .underlink {
   position: relative;
   color: var(--ink);
