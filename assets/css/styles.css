@@ -50,9 +50,9 @@
   --ink: #3f1f33;
   --muted: #846071;
   --line: #e4cfb4;
-  --coral: #dd5637;
-  --coral-deep: #c14526;
-  --pink: #ff4fa3;
+  --coral: #c14526;
+  --coral-deep: #a3341c;
+  --pink: #ff1a88;
   --rose: #c81e4e;
   --yellow: #e3a23c;
   --berry: #7c2a4c;
@@ -107,9 +107,9 @@
   --ink: #3f1f33;
   --muted: #846071;
   --line: #e4cfb4;
-  --coral: #dd5637;
-  --coral-deep: #c14526;
-  --pink: #ff4fa3;
+  --coral: #c14526;
+  --coral-deep: #a3341c;
+  --pink: #ff1a88;
   --rose: #c81e4e;
   --yellow: #e3a23c;
   --berry: #7c2a4c;
@@ -335,12 +335,34 @@ nav .pill { padding: 9px 20px; }
 }
 
 .photowrap {
+  position: relative;
   width: min(430px,94%);
   overflow: hidden;
   border-radius: 0 0 50% 50% / 0 0 11% 11%;
 }
 
+/* The pink circle behind the photo. Geometry (size, position) measured
+   off the original rachel.webp photo, where a pink ring used to be baked
+   into the pixels. */
+.photocircle {
+  position: absolute;
+  width: 84.5%;
+  aspect-ratio: 1;
+  top: 3.75%;
+  left: 9.5%;
+  border-radius: 50%;
+  background: var(--pink);
+  opacity: .8; /* light mode only; full opacity in dark mode below */
+}
+
+@media (prefers-color-scheme: dark) {
+  .photocircle { opacity: 1; }
+}
+
+:root[data-theme="dark"] .photocircle { opacity: 1; }
+
 .mephoto {
+  position: relative;
   width: 100%;
   height: auto;
   display: block;
@@ -391,6 +413,10 @@ nav .pill { padding: 9px 20px; }
 .band-pink .eyebrow { color: var(--yellow); }
 
 .band-peach { background: var(--peach); }
+
+/* The base coral eyebrow color is short of AA on the peach band, so this
+   spot alone uses --coral-deep instead. */
+.band-peach .eyebrow { color: var(--coral-deep); }
 
 .eyebrow {
   display: block;
@@ -656,7 +682,7 @@ h2.left { text-align: left; }
 .chip .h { color: var(--pink); }
 
 /* ======================================================================
-   Home: contact section and footer
+   Home: contact section
    ====================================================================== */
 
 .contact { padding: 80px 0 60px; text-align: center; }
@@ -678,16 +704,6 @@ h2.left { text-align: left; }
   color: var(--muted);
   max-width: 44em;
   margin: 0 auto 26px;
-}
-
-footer {
-  padding: 26px 0 56px;
-  color: var(--muted);
-  font-size: .85rem;
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
 }
 
 /* ======================================================================
