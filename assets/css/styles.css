@@ -267,7 +267,7 @@ nav .pill { padding: 9px 20px; }
   font-size: clamp(2.7rem,6.4vw,4.3rem);
   line-height: 1.02;
   font-weight: 800;
-  margin: 0 0 20px;
+  margin: 0 0 40px;
   letter-spacing: -.015em;
   text-wrap: balance;
 }
@@ -275,15 +275,9 @@ nav .pill { padding: 9px 20px; }
 .hero h1 .script {
   color: var(--pink);
   font-size: 1.28em;
-  line-height: .9;
   font-weight: 400;
-  display: block;
-  margin-bottom: -.3em;
-  position: relative;
-  z-index: 0;
+  display: inline;
 }
-
-.hero h1 .rest { position: relative; z-index: 1; }
 
 .hero .lede {
   font-size: 1.1rem;
@@ -654,10 +648,10 @@ h2.left { text-align: left; }
   text-wrap: balance;
 }
 
-.quote .script {
-  color: var(--rose);
-  font-weight: 400;
-  font-size: 1.4em;
+.quote .quote-pink {
+  color: var(--pink);
+  font-size: 1.35em;
+  margin: 0 .12em;
 }
 
 .chips {
